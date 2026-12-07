@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --sidebling-green: #009951;
+  --sidebling-surface-shell: rgba(255, 255, 255, 0.08);
+  --sidebling-surface-card: rgba(255, 255, 255, 0.04);
+  --sidebling-surface-badge: rgba(255, 255, 255, 0.14);
+  --sidebling-border-subtle: rgba(255, 255, 255, 0.2);
+  --sidebling-border-focus: rgba(255, 255, 255, 0.55);
+}
+
+@theme inline {
+  --color-brand: var(--sidebling-green);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: var(--sidebling-green);
+  color: #ffffff;
+  font-family: var(--font-sans);
+}
+
